@@ -11,7 +11,6 @@ export const books: Book[] = [
         category: "داستان",
         rating: 4.9,
         language: "فرانسوی",
-        year: 1943,
     },
     {
         id: "one-hundred-years-of-solitude",
@@ -23,7 +22,7 @@ export const books: Book[] = [
         category: "رمان",
         rating: 4.8,
         language: "اسپانیایی",
-        year: 1967,
+
     },
     {
         id: "1984",
@@ -35,7 +34,7 @@ export const books: Book[] = [
         category: "کلاسیک",
         rating: 4.8,
         language: "انگلیسی",
-        year: 1949,
+
     },
     {
         id: "pride-and-prejudice",
@@ -47,7 +46,7 @@ export const books: Book[] = [
         category: "رمان",
         rating: 4.7,
         language: "انگلیسی",
-        year: 1813,
+
     },
     {
         id: "the-alchemist",
@@ -59,7 +58,7 @@ export const books: Book[] = [
         category: "فلسفه",
         rating: 4.6,
         language: "پرتغالی",
-        year: 1988,
+
     },
     {
         id: "animal-farm",
@@ -71,7 +70,7 @@ export const books: Book[] = [
         category: "کلاسیک",
         rating: 4.7,
         language: "انگلیسی",
-        year: 1945,
+
     },
     {
         id: "the-great-gatsby",
@@ -83,7 +82,7 @@ export const books: Book[] = [
         category: "رمان",
         rating: 4.5,
         language: "انگلیسی",
-        year: 1925,
+
     },
     {
         id: "crime-and-punishment",
@@ -95,7 +94,7 @@ export const books: Book[] = [
         category: "فلسفه",
         rating: 4.9,
         language: "روسی",
-        year: 1866,
+
     },
 ];
 
